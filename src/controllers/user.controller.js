@@ -29,7 +29,7 @@ const registerUser=asyncHandler( async (req,res) => {
       }
 
       const avatar=await uploadOnCloudinary(avatarLocalPath)
-      const coverImageLocalPath=await uploadOnCloudinary(coverImageLocalPath)
+      const coverimageLocalPath=await uploadOnCloudinary(coverImageLocalPath)
       if(!avatar){
          throw new ApiError(400,"avatar file is required")
       }
